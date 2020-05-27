@@ -1,1 +1,0 @@
-_**### Copyright © 2020  Agnisys technology. All rights reserved.**_
