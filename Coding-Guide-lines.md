@@ -23,17 +23,17 @@
 * Synchronize access to shared mutable data
 * Prefer executors to tasks and threads
 * Document thread safety
-**Exceptions**
+### **Exceptions**
 * Use Exceptions rather than Return codes or nulls
 * Prefer runtime exceptions
 * Use checked exceptions for (really) recoverable conditions and runtime exceptions for programming errors
 * Favor the use of standard exceptions
 * Don't ignore exceptions
-**Tests**
+### **Tests**
 * Write unit tests for every business method
 * Write integration/functional tests for the prepared functionality
 * Do not forget to adjust tests to changes in the existing functionalities
-**Security**
+### **Security**
 * Beware injection inclusion - do not join parameters with query 'by hand', use dedicated mechanisms
 * Beware cross site scripting attack - always escape untrusted input before printing (e.g. use <c:out in jsp)
 * Validate inputs (for valid data, size, range, boundary conditions, etc) Limit the accessibility of packages, classes, interfaces, methods, and fields*
@@ -49,11 +49,10 @@
 * Avoid exposing constructors of sensitive classes
 * Avoid serialization for security-sensitive classes
 * Guard sensitive data during serialization
-**Performance**
-* Limit database queries
+### **Performance**
 * Count instead of list.size()
 * Load only necessary objects (lazy loading) in the given situation
-* Beware the performance of string concatenation
+* Beware the performance of string concatenation use stringbuilder/stringbuffer
 * Avoid excessive synchronization
 * Keep Synchronized Sections Small
 * Avoid creating unnecessary objects
